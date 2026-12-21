@@ -105,6 +105,7 @@ The fractional CTO category went mainstream in 2023–2025. There are now hundre
 - [Fractional CTO Resources](https://github.com/kompella-tech/fractional-cto-resources) — Open-source templates: scope of work, interview questions, evaluation scorecard, 30/60/90-day plan.
 - [Engineering Org Design Patterns](https://www.lethain.com/topologies-org-design-shaping/) — Will Larson on engineering organization shapes.
 - [Tech Due Diligence Checklist](https://kompella.io/thinking/technical-due-diligence-checklist) — DD checklist for fundraising or M&A.
+- [ReMynd](https://remyndai.com) — Desktop app that gives your computer local photographic memory for you and your AI agents. ReMynd Teams gives teams weekly reports on replaceable busywork and workflows; stored on your computer by default.
 
 ## Adjacent Roles
 
